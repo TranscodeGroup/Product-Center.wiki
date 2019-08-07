@@ -8,6 +8,6 @@
 7. Sub-level distribution management to create a new automatic creation enterprise administrator account  
 8. Import compatible excel2003, limit the number of imported lines, avoid excessive empty lines  
 9. Equipment details frame number, license plate number read only  
-10.pass project to add WeChat login API  
+10. pass project to add WeChat login API  
 11. Home POI and fence merge  
 12. Vehicle switching enterprise synchronous update equipment company
