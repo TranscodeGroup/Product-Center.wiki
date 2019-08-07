@@ -10,4 +10,4 @@
 ## 测试版下载地址(仅支持提供过udid的设备)
 
 1. 中车在线/TGtrack：<https://fir.im/5hfu>
-2. Geckram G-Track：<https://fir.im/smuy>
+2. Distar GPS：<https://fir.im/835t>
