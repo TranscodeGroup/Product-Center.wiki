@@ -22,7 +22,7 @@ Distargps synopsis.
 * [下载地址](Tracker-Android下载地址)
 * [更新日志](Tracker-Android更新日志)
 
-# Tracker-iOS wiki
+# Tracker-iOS
 
 包括 [中车在线](https://apps.apple.com/cn/app/中车在线/id1259661466)、[TGtrack](https://apps.apple.com/us/app/tgtrack/id1259661466)、[Distar GPS](https://apps.apple.com/us/app/distar-gps/id1250676694)、[Geckram G-Track](https://apps.apple.com/us/app/geckram-g-track/id1386602448)
 
