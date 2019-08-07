@@ -1,11 +1,5 @@
 
-<div style="display:none;" comment="仅仅用来生成链接, 方便引用...">
-- [v2.0.5](#v205)
-- [v2.0.2](#v202)
-- [v1.4.9.geckram](#v149geckram)
-- [v1.8.6](#v186)
-- [v1.7.0](#v170)
-</div>
+## 索引
 
 | 时间       | 版本号                         | 中车在线 | TGtrack | Distar GPS | Geckram G-Track |
 | ---------- | ------------------------------ | :------: | :-----: | :--------: | :-------------: |
@@ -17,7 +11,11 @@
 
 ## [v2.0.5](https://github.com/TranscodeGroup/Tracker-Android/releases/tag/v2.0.5)
 
+1. 性能和UI优化
+
 ## [v2.0.2](https://github.com/TranscodeGroup/Tracker-Android/releases/tag/v2.0.2)
+
+1. 性能和UI优化
 
 ## [v1.4.9.geckram](https://github.com/TranscodeGroup/Tracker-Android/releases/tag/v1.4.9.geckram)
 
