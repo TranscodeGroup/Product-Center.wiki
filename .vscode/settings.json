@@ -2,5 +2,10 @@
     "editor.fontFamily": "Inconsolata, '微软雅黑'",
     "[markdown]": {
         "editor.wordWrap": "off"
+    },
+    "markdownlint.config": {
+        "MD013": false,
+        "MD033": false,
+        "MD041": false,
     }
 }
