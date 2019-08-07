@@ -3,7 +3,7 @@ Welcome to the Product-Center wiki!
 
 TGtrack synopsis.
 
-* TGtrack 3.0 was released at 2019-08-07
+* [TGtrack 3.0 was released at 2019-08-07](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-3.0)
 * TGtrack 2.0 was released at 2018-08-07
 * TGtrack 1.0 was released at 2017-08-07
 
