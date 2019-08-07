@@ -5,7 +5,7 @@ TGtrack synopsis.
 
 * [TGtrack 3.0 was released at 2019-08-07](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-3.0)
 * [TGtrack 2.0 was released at 2018-08-07](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-3.0)
-* [v20190528 English](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-v20190528_EN)/[v20190528 Chinese](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-v20190528_CN)
+* [TGtrack v20190528 English](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-v20190528_EN)/[Chinese](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-v20190528_CN)
 
 # Distargps wiki
 
