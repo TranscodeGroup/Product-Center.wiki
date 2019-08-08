@@ -3,7 +3,7 @@ Welcome to the Product-Center wiki!
 
 TGtrack synopsis.
 
-* [TGtrack 3.0 was released at 2019-08-07](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-3.0)
+* [TGtrack v20190719 English](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-v20190719_EN)/[Chinese](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-v20190719_CN)
 * [TGtrack v20190701 English](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-v20190701_EN)/[Chinese](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-v20190701_CN)
 * [TGtrack v20190528 English](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-v20190528_EN)/[Chinese](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-v20190528_CN)
 
