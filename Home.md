@@ -5,7 +5,7 @@ TGtrack synopsis.
 
 * [TGtrack v20190719 English](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-v20190719_EN)/[Chinese](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-v20190719_CN)
 * [TGtrack v20190701 English](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-v20190701_EN)/[Chinese](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-v20190701_CN)
-* [TGtrack v20190528 English](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-v20190528_EN)/[Chinese](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-v20190528_CN)
+* [TGtrack v20190528 English](TGtrack-v20190528_EN)/[Chinese](TGtrack-v20190528_CN)
 
 # Distargps wiki
 
