@@ -3,17 +3,17 @@ Welcome to the Product-Center wiki!
 
 TGtrack synopsis.
 
-* [TGtrack v20190719 English](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-v20190719_EN)/[Chinese](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-v20190719_CN)
-* [TGtrack v20190701 English](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-v20190701_EN)/[Chinese](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-v20190701_CN)
+* [TGtrack v20190719 English](TGtrack-v20190719_EN)/[Chinese](TGtrack-v20190719_CN)
+* [TGtrack v20190701 English](TGtrack-v20190701_EN)/[Chinese](TGtrack-v20190701_CN)
 * [TGtrack v20190528 English](TGtrack-v20190528_EN)/[Chinese](TGtrack-v20190528_CN)
 
 # Distargps wiki
 
 Distargps synopsis.
 
-* [Distargps 3.0 was released at 2019-08-07](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-3.0)
-* [Distargps 2.0 was released at 2018-08-07](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-3.0)
-* [Distargps 1.0 was released at 2017-08-07](https://github.com/TranscodeGroup/Product-Center/wiki/TGtrack-3.0)
+* [Distargps 3.0 was released at 2019-08-07](TGtrack-3.0)
+* [Distargps 2.0 was released at 2018-08-07](TGtrack-3.0)
+* [Distargps 1.0 was released at 2017-08-07](TGtrack-3.0)
 
 # Tracker-Android
 
