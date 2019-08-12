@@ -9,7 +9,7 @@ TGtrack synopsis.
 
 # Distargps wiki
 
-Distargps synopsis.
+Distargps synopsis.(www.distargps.com)
 
 * [Distargps v2019-07-22](TGtrack-3.0)
 * [Distargps v2019-07-01](TGtrack-3.0)
