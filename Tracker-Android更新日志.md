@@ -1,13 +1,25 @@
 
 ## 索引
 
+1. 已`.beta`结尾的是beta版，不发布到商城，只发布到[fir.im](https://fir.im)，下载地址在[这里](Tracker-Android下载地址#%E6%B5%8B%E8%AF%95%E7%89%88%E4%B8%8B%E8%BD%BD%E5%9C%B0%E5%9D%80)
+
 | 时间       | 版本号                         | 中车在线 | TGtrack | Distar GPS | Geckram G-Track |
 | ---------- | ------------------------------ | :------: | :-----: | :--------: | :-------------: |
+| 2019-08-12 | [v2.1.2.beta](#v212beta)       |          |         |            |                 |
 | 2019-04-18 | [v2.0.5](#v205)                |    Y     |         |            |                 |
 | 2019-04-15 | [v2.0.2](#v202)                |          |    Y    |     Y      |                 |
 | 2019-03-18 | [v1.4.9.geckram](#v149geckram) |          |         |            |        Y        |
 |            | [v1.8.6](#v186)                |    Y     |    Y    |     Y      |                 |
 |            | [v1.7.0](#v170)                |    Y     |    Y    |     Y      |                 |
+
+## [v2.1.2.beta](https://github.com/TranscodeGroup/Tracker-Android/releases/tag/v2.1.2.beta)
+
+1. 增加语音对讲
+2. 增加微信登录(中车在线和TGtrack)
+3. 增加1078指令
+4. 修复首次安装引导不显示的问题
+5. 简单适配Android Q
+6. 修复Bug&优化UI
 
 ## [v2.0.5](https://github.com/TranscodeGroup/Tracker-Android/releases/tag/v2.0.5)
 
