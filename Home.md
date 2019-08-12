@@ -11,9 +11,9 @@ TGtrack synopsis.
 
 Distargps synopsis.
 
-* [Distargps 3.0 was released at 2019-08-07](TGtrack-3.0)
-* [Distargps 2.0 was released at 2018-08-07](TGtrack-3.0)
-* [Distargps 1.0 was released at 2017-08-07](TGtrack-3.0)
+* [Distargps v2019-07-22](TGtrack-3.0)
+* [Distargps v2019-07-01](TGtrack-3.0)
+* [Distargps v2019-06-24](TGtrack-3.0)
 
 # Tracker-Android
 
