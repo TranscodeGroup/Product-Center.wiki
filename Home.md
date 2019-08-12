@@ -11,8 +11,8 @@ TGtrack (www.tgtrack.com)
 
 Distargps (www.distargps.com)
 
-* Distargps [v20190722](TGtrack-3.0)
-* Distargps [v20190701](TGtrack-3.0)
+* Distargps [v20190722](Distargps-v20190722)
+* Distargps [v20190701](Distargps-v20190701)
 * Distargps [v20190624](Distargps-v20190624)
 
 # Tracker-Android
