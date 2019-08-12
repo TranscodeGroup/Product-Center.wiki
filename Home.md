@@ -13,7 +13,7 @@ Distargps (www.distargps.com)
 
 * [Distargps v2019-07-22](TGtrack-3.0)
 * [Distargps v2019-07-01](TGtrack-3.0)
-* [Distargps v2019-06-24](TGtrack-3.0)
+* [Distargps v2019-06-24](v20190624)
 
 # Tracker-Android
 
