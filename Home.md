@@ -1,7 +1,7 @@
 Welcome to the Product-Center wiki!
 # TGtrack wiki
 
-TGtrack synopsis.
+TGtrack (www.tgtrack.com)
 
 * [TGtrack v20190719 English](TGtrack-v20190719_EN)/[Chinese](TGtrack-v20190719_CN)
 * [TGtrack v20190701 English](TGtrack-v20190701_EN)/[Chinese](TGtrack-v20190701_CN)
@@ -9,7 +9,7 @@ TGtrack synopsis.
 
 # Distargps wiki
 
-Distargps synopsis.(www.distargps.com)
+Distargps (www.distargps.com)
 
 * [Distargps v2019-07-22](TGtrack-3.0)
 * [Distargps v2019-07-01](TGtrack-3.0)
