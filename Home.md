@@ -18,7 +18,7 @@ Distargps (www.distargps.com)
 
 # Tracker-Android
 
-包括 [中车在线](https://www.coolapk.com/apk/202448)、[TGtrack](https://play.google.com/store/apps/details?id=com.tgtrack.tg)、[Distar GPS](https://play.google.com/store/apps/details?id=com.soling_ss.motorcycle)、[Geckram G-Track](https://play.google.com/store/apps/details?id=com.tgtrack.geckram)
+包括 [中车在线](https://www.coolapk.com/apk/202448)、[TGtrack](https://play.google.com/store/apps/details?id=com.tgtrack.tg)、[Distar GPS](https://play.google.com/store/apps/details?id=com.soling_ss.motorcycle)、[Blaupunkt](https://play.google.com/store/apps/details?id=com.tgtrack.blaupunkt)、[Geckram G-Track](https://play.google.com/store/apps/details?id=com.tgtrack.geckram)
 
 * [下载地址](Tracker-Android下载地址)
 * [更新日志](Tracker-Android更新日志)
