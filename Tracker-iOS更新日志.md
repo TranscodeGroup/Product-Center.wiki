@@ -10,7 +10,7 @@
 |            | [v1.5.0](#v150)                |    Y     |    Y    |            |         Y       |
 
 
-##[v2.1.3](https://github.com/TranscodeGroup/Tracker-iOS/releases/tag/V2.1.3)
+## [v2.1.3](https://github.com/TranscodeGroup/Tracker-iOS/releases/tag/V2.1.3)
 1. 优化了部分的UI界面
 2. 对讲增加了声音路由
 3. 微信登陆（只有TGtrack包含该功能）
