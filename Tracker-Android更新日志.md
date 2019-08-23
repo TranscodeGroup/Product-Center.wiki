@@ -6,12 +6,17 @@
 
 | 时间       | 版本号                         | 中车在线 | TGtrack | Distar GPS | Blaupunkt | Geckram G-Track |
 | ---------- | ------------------------------ | :------: | :-----: | :--------: | :-------: | :-------------: |
+| 2019-08-23 | [v2.1.3](#v213)                |          |    Y    |     Y      |           |                 |
 | 2019-08-12 | [v2.1.2.beta](#v212beta)       |          |         |            |           |                 |
 | 2019-04-18 | [v2.0.5](#v205)                |    Y     |         |            |           |                 |
 | 2019-04-15 | [v2.0.2](#v202)                |          |    Y    |     Y      |           |                 |
 | 2019-03-18 | [v1.4.9.geckram](#v149geckram) |          |         |            |           |        Y        |
 |            | [v1.8.6](#v186)                |    Y     |    Y    |     Y      |           |                 |
 |            | [v1.7.0](#v170)                |    Y     |    Y    |     Y      |           |                 |
+
+## [v2.1.3](https://github.com/TranscodeGroup/Tracker-Android/releases/tag/v2.1.3)
+
+1. 修复Bug&优化UI
 
 ## [v2.1.2.beta](https://github.com/TranscodeGroup/Tracker-Android/releases/tag/v2.1.2.beta)
 
