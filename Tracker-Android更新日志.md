@@ -16,7 +16,7 @@
 
 ## [v2.1.3](https://github.com/TranscodeGroup/Tracker-Android/releases/tag/v2.1.3)
 
-1. 修复Bug&优化UI
+1. Google Play版的App支持64位系统，Wifi直连设备功能由于没有64位so，被屏蔽
 
 ## [v2.1.2.beta](https://github.com/TranscodeGroup/Tracker-Android/releases/tag/v2.1.2.beta)
 
