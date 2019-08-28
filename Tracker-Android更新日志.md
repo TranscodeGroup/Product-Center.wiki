@@ -6,6 +6,7 @@
 
 | 时间       | 版本号                         | 中车在线 | TGtrack | Distar GPS | Blaupunkt | Geckram G-Track |
 | ---------- | ------------------------------ | :------: | :-----: | :--------: | :-------: | :-------------: |
+| 2019-08-28 | [v2.1.5](#v215beta)            |          |         |            |           |                 |
 | 2019-08-27 | [v2.1.4](#v214)                |          |    Y    |     Y      |           |                 |
 | 2019-08-23 | [v2.1.3](#v213)                |          |    Y    |     Y      |           |                 |
 | 2019-08-12 | [v2.1.2.beta](#v212beta)       |          |         |            |           |                 |
@@ -14,6 +15,10 @@
 | 2019-03-18 | [v1.4.9.geckram](#v149geckram) |          |         |            |           |        Y        |
 |            | [v1.8.6](#v186)                |    Y     |    Y    |     Y      |           |                 |
 |            | [v1.7.0](#v170)                |    Y     |    Y    |     Y      |           |                 |
+
+## [v2.1.5.beta](https://github.com/TranscodeGroup/Tracker-Android/releases/tag/v2.1.5.beta)
+
+1. 修复音频结束时间戳错误导致录制失败的问题，改进录制失败时的提示
 
 ## [v2.1.4](https://github.com/TranscodeGroup/Tracker-Android/releases/tag/v2.1.4)
 
