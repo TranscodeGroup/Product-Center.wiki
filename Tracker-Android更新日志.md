@@ -6,7 +6,8 @@
 
 | 时间       | 版本号                         | 中车在线 | TGtrack | Distar GPS | Blaupunkt | Geckram G-Track |
 | ---------- | ------------------------------ | :------: | :-----: | :--------: | :-------: | :-------------: |
-| 2019-08-28 | [v2.1.5.beta](#v215beta)            |          |         |            |           |                 |
+| 2019-09-02 | [v2.1.8.beta](#v218beta)       |          |         |            |           |                 |
+| 2019-08-28 | [v2.1.5.beta](#v215beta)       |          |         |            |           |                 |
 | 2019-08-27 | [v2.1.4](#v214)                |          |    Y    |     Y      |           |                 |
 | 2019-08-23 | [v2.1.3](#v213)                |          |    Y    |     Y      |           |                 |
 | 2019-08-12 | [v2.1.2.beta](#v212beta)       |          |         |            |           |                 |
@@ -15,6 +16,12 @@
 | 2019-03-18 | [v1.4.9.geckram](#v149geckram) |          |         |            |           |        Y        |
 |            | [v1.8.6](#v186)                |    Y     |    Y    |     Y      |           |                 |
 |            | [v1.7.0](#v170)                |    Y     |    Y    |     Y      |           |                 |
+
+## [v2.1.8.beta](https://github.com/TranscodeGroup/Tracker-Android/commit/ba4b00d66fd453d874b8e9f8ac282edf1c5cfc00)
+
+1. 过滤为空的频道名
+2. 换用泰国的Google Map key
+3. car-assist模块添加64为so
 
 ## [v2.1.5.beta](https://github.com/TranscodeGroup/Tracker-Android/releases/tag/v2.1.5.beta)
 
