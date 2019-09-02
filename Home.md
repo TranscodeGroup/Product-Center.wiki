@@ -17,7 +17,7 @@ Distargps (www.distargps.com)
 * Distargps [v20190722](Distargps-v20190722)
 * Distargps [v20190701](Distargps-v20190701)
 * Distargps [v20190624](Distargps-v20190624)
-#### [服务器部署](Distargps服务器部署)
+[服务器部署](Distargps服务器部署)
 
 # Tracker-Android
 
