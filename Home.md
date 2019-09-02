@@ -11,7 +11,7 @@ TGtrack (www.tgtrack.com)
 # Distargps wiki
 
 Distargps (www.distargps.com)
-[服务器部署](Distargps服务器部署)
+服务器部署(Distargps服务器部署)
 
 * Distargps [v20190902](Distargps-v20190902)
 * Distargps [v20190808](Distargps-v20190808)
