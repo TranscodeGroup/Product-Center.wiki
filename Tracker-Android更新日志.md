@@ -21,7 +21,7 @@
 
 1. 过滤为空的频道名
 2. 换用泰国的Google Map key
-3. car-assist模块添加64为so
+3. car-assist模块添加64位so, 所有版本都包含该模块
 
 ## [v2.1.5.beta](https://github.com/TranscodeGroup/Tracker-Android/releases/tag/v2.1.5.beta)
 
