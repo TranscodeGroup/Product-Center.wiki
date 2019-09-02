@@ -8,5 +8,6 @@
 * 1.2 【Video】Request only primary stream playback，Supporting Jump Channel
 * 1.3  New Language, Vietnamese, Testing
 
+## 中文概述
 * 支持对讲
 * 支持半时区,视频回放只查询主码流，新增越南语[内测]
