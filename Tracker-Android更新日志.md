@@ -6,6 +6,7 @@
 
 | 时间       | 版本号                         | 中车在线 | TGtrack | Distar GPS | Blaupunkt | Geckram G-Track |
 | ---------- | ------------------------------ | :------: | :-----: | :--------: | :-------: | :-------------: |
+| 2019-09-02 | [v2.1.9](#v219)                |    Y     |    Y    |     Y      |           |                 |
 | 2019-09-02 | [v2.1.8.beta](#v218beta)       |          |         |            |           |                 |
 | 2019-08-28 | [v2.1.5.beta](#v215beta)       |          |         |            |           |                 |
 | 2019-08-27 | [v2.1.4](#v214)                |          |    Y    |     Y      |           |                 |
@@ -16,6 +17,11 @@
 | 2019-03-18 | [v1.4.9.geckram](#v149geckram) |          |         |            |           |        Y        |
 |            | [v1.8.6](#v186)                |    Y     |    Y    |     Y      |           |                 |
 |            | [v1.7.0](#v170)                |    Y     |    Y    |     Y      |           |                 |
+
+## [v2.1.9](https://github.com/TranscodeGroup/Tracker-Android/releases/tag/v2.1.9)
+
+1. 视频通道名为空不显示
+2. 修复Bug&优化UI
 
 ## [v2.1.8.beta](https://github.com/TranscodeGroup/Tracker-Android/commit/ba4b00d66fd453d874b8e9f8ac282edf1c5cfc00)
 
