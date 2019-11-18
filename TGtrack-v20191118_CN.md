@@ -3,3 +3,4 @@
 3. 更新了Here Map和Baidu Map的key
 4. 新增葡萄牙语
 5. 修改泰国redis单机
+6. 修复车辆授权用户权限
