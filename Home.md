@@ -4,6 +4,7 @@ Welcome to the Product-Center wiki!
 TGtrack (www.tgtrack.com)
 
 * TGtrack v20191209 [Chinese](TGtrack-v20191209_CN)
+* TGtrack v20191205 [Chinese](TGtrack-v20191205_CN)
 * TGtrack v20191118 [Chinese](TGtrack-v20191118_CN)
 * TGtrack v20190909 [English](TGtrack-v20190909_EN)/[Chinese](TGtrack-v20190909_CN)
 * TGtrack v20190905 [English](TGtrack-v20190905_EN)/[Chinese](TGtrack-v20190905_CN)
