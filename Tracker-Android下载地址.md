@@ -14,9 +14,9 @@
 
 ## 测试版下载地址
 
-1. TGtrack：<https://fir.im/p7kj>
-1. Blaupunkt：<https://fir.im/gyr8>
-1. Distar GPS：<https://fir.im/x3bm>
+1. TGtrack：<http://d.alphaqr.com/l4ft>
+1. Blaupunkt：<http://d.alphaqr.com/rkju>
+1. Distar GPS：<http://d.alphaqr.com/xv1w>
 1. Geckram G-Track：<https://fir.im/smuy>
 
 ## 其他
