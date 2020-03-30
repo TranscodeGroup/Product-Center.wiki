@@ -10,6 +10,7 @@
 
 ## 测试版下载地址(仅支持提供过udid的设备)
 
-1. 中车在线/TGtrack：<http://d.alphaqr.com/n3g4>
-2. Distar GPS：<http://d.alphaqr.com/duzf>
-3. Blaupunkt：<http://d.alphaqr.com/khsv>
+1. 中车在线/TGtrack：<http://fir.transcodegroup.cn/n3g4>
+2. Distar GPS：<http://fir.transcodegroup.cn/duzf>
+3. Blaupunkt：<http://fir.transcodegroup.cn/khsv>
+4. TGBus：<http://fir.transcodegroup.cn/capn>
