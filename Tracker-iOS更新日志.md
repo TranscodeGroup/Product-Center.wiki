@@ -2,6 +2,7 @@
 
 | 时间       | 版本号                         | 中车在线 | TGtrack | Distar GPS | Geckram G-Track |  Blaupunkt |
 | ---------- | ------------------------------ | :------: | :-----: | :--------: | :-------------: | :--------: |
+| 2020-04-21 | [v2.2.5](#v225)                |     Y    |    Y    |            |                 |            |
 | 2020-04-09 | [v2.2.4](#v224)                |     Y    |    Y    |            |                 |            |
 | 2020-04-08 | [v2.2.3](#v223)                |          |         |     Y      |                 |            |
 | 2020-03-26 | [v2.2.2](#v222)                |          |    Y    |            |                 |      Y     |
@@ -19,6 +20,9 @@
 | 2019-04-23 | [v2.0.3](#v203)                |    Y     |    Y    |            |                 |            |
 | 2019-04-15 | [v2.0.0](#v200)                |    Y     |    Y    |            |                 |            |
 |            | [v1.5.0](#v150)                |    Y     |    Y    |            |         Y       |            |
+
+## [v2.2.5](https://github.com/TranscodeGroup/Tracker-iOS/releases/tag/V2.2.5)
+1. 重写trip->travel
 
 ## [v2.2.4](https://github.com/TranscodeGroup/Tracker-iOS/releases/tag/V2.2.4)
 1. 添加了bugly
