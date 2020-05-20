@@ -24,7 +24,8 @@
 |            | [v1.5.0](#v150)                |    Y     |    Y    |            |         Y       |            |
 
 ## [v2.2.9](https://github.com/TranscodeGroup/Tracker-iOS/releases/tag/V2.2.9)
-1. 修复了重写产生的一些问题
+1. 修复了扫描的一些问题；
+2. 更新了IST的一些修改。
 
 ## [v2.2.8](https://github.com/TranscodeGroup/Tracker-iOS/releases/tag/V2.2.8)
 1. 修复了重写产生的一些问题
