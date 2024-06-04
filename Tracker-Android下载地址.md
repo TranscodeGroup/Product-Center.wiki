@@ -16,7 +16,7 @@
 
 1. TGtrack：<http://fir.transcodegroup.com/l4ft>
 2. Blaupunkt：<http://fir.transcodegroup.com/qsavgr>
-3. Distar GPS：<http://fir.transcodegroup.com/xv1w>
+3. Distar GPS：<http://fir.transcodegroup.com/15f93n>
 4. ~~Geckram G-Track：<https://fir.im/smuy>~~
 
 ## 其他
