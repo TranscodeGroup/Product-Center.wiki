@@ -21,7 +21,7 @@ View version update details:
 
 ## Tracker-Android
 
-* [Downloads](Tracker-Android下载地址)
+* [Downloads / 下载地址](Tracker-Android下载地址)
 * [更新日志](Tracker-Android更新日志)
 
 ## Tracker-iOS

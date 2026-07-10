@@ -1,6 +1,6 @@
 # Tracker Android Download Links
 
-## Release Version Downloads
+## Release / 发布版下载地址
 
 `Joining the open beta` gives you earlier access to app updates
 
@@ -11,13 +11,13 @@
 3. Blaupunkt: <https://play.google.com/store/apps/details?id=com.tgtrack.blaupunkt2>
 4. ~~Geckram G-Track: <https://play.google.com/store/apps/details?id=com.tgtrack.geckram>~~
 
-## Beta Version Downloads
+## Beta / 测试版下载地址
 
 1. TGtrack: <http://fir.transcodegroup.com/l4ft>
 2. TripsDD/Distar GPS: <http://fir.transcodegroup.com/p2wt9mrk>
 3. Blaupunkt: <http://fir.transcodegroup.com/qsavgr>
 4. Geckram G-Track: <http://fir.transcodegroup.com/gu7cw3y9>
 
-## Other
+## Other / 其他
 
 1. CMSV6: <https://fir.im/rycp>
